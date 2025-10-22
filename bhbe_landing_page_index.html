@@ -1,0 +1,198 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Being Human with a Broken Edge • BHBE</title>
+  <meta name="description" content="BHBE — real‑talk motivation and digital tools for discipline, peace, and purpose." />
+  <meta property="og:title" content="Being Human with a Broken Edge • BHBE" />
+  <meta property="og:description" content="Real‑talk motivation and digital tools for discipline, peace, and purpose." />
+  <meta property="og:type" content="website" />
+  <meta name="theme-color" content="#111111" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%23111111'/%3E%3Cpath d='M12 40 L32 12 L52 40' stroke='%23C6A56F' stroke-width='6' fill='none' stroke-linecap='round'/%3E%3Cpath d='M20 48 h24' stroke='%23B34A2D' stroke-width='6' stroke-linecap='round'/%3E%3C/svg%3E" />
+  <style>
+    :root{
+      --bg:#0e0e10; /* near-black */
+      --ink:#f4f4f4; /* soft white */
+      --steel:#4a4a4a; /* cool gray */
+      --bronze:#c6a56f; /* muted bronze */
+      --rust:#b34a2d; /* rust red */
+      --muted:#9a9a9a;
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%}
+    body{margin:0;background:var(--bg);color:var(--ink);font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Ubuntu,Cantarell,'Helvetica Neue',Arial,sans-serif;line-height:1.6}
+    a{color:var(--bronze);text-decoration:none}
+    a:hover{opacity:.9}
+    .wrapper{max-width:1120px;margin-inline:auto;padding:24px}
+    header{position:sticky;top:0;background:linear-gradient(180deg, rgba(14,14,16,.95), rgba(14,14,16,.8));backdrop-filter:saturate(1.2) blur(6px);border-bottom:1px solid rgba(198,165,111,.2);z-index:10}
+    .nav{display:flex;align-items:center;justify-content:space-between;gap:16px}
+    .brand{display:flex;align-items:center;gap:14px}
+    .brand-mark{width:28px;height:28px;border-radius:8px;background:#111;display:grid;place-items:center;box-shadow:0 0 0 1px rgba(198,165,111,.28) inset}
+    .brand-mark svg{width:18px;height:18px}
+    .brand h1{font-size:16px;letter-spacing:.08em;margin:0;text-transform:uppercase}
+    .tag{font-size:12px;color:var(--muted)}
+    .nav a.btn{border:1px solid var(--bronze);padding:10px 14px;border-radius:10px;color:var(--ink);display:inline-flex;align-items:center;gap:8px}
+    .hero{padding:96px 0;background:
+      radial-gradient(1200px 600px at 10% 0%, rgba(179,74,45,.12), transparent),
+      radial-gradient(1000px 560px at 90% 10%, rgba(198,165,111,.10), transparent),
+      linear-gradient(180deg, rgba(255,255,255,.02), transparent)}
+    .hero h2{font-size:clamp(36px,4.5vw,64px);line-height:1.05;margin:0 0 10px}
+    .hero p{max-width:720px;color:#d8d8d8;margin:0 0 24px}
+    .grid{display:grid;gap:24px}
+    @media (min-width:880px){.grid.cols-3{grid-template-columns:repeat(3,1fr)}}
+    .card{border:1px solid rgba(198,165,111,.18);background:linear-gradient(180deg, rgba(255,255,255,.02), rgba(255,255,255,.00));border-radius:16px;padding:18px}
+    .card h3{margin:6px 0 6px;font-size:18px}
+    .pill{display:inline-block;border:1px solid rgba(179,74,45,.5);color:#f1e9e6;padding:2px 10px;border-radius:999px;font-size:12px;letter-spacing:.04em;text-transform:uppercase}
+    .kicker{color:var(--muted);text-transform:uppercase;letter-spacing:.12em;font-size:12px}
+    .split{display:grid;gap:32px}
+    @media (min-width:960px){.split{grid-template-columns:1.1fr .9fr;align-items:center}}
+    .cta{display:flex;gap:12px;flex-wrap:wrap}
+    .btn{border:1px solid rgba(198,165,111,.6);background:#121214;color:var(--ink);padding:12px 16px;border-radius:12px}
+    .btn.primary{background:var(--bronze);color:#111;border-color:var(--bronze);font-weight:600}
+    .btn.ghost{border-color:rgba(198,165,111,.35)}
+    section{padding:56px 0}
+    .muted{color:#c9c9c9}
+    .footer{border-top:1px solid rgba(198,165,111,.2);padding:36px 0;color:#cfcfcf}
+    input,button{font:inherit}
+    .subscribe{display:flex;gap:10px;flex-wrap:wrap}
+    .subscribe input{flex:1;min-width:220px;background:#0b0b0d;border:1px solid rgba(198,165,111,.28);border-radius:12px;padding:12px 14px;color:var(--ink)}
+    .legal{font-size:12px;color:var(--muted)}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrapper nav">
+      <div class="brand">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M4 16L12 4l8 12" stroke="%23C6A56F" stroke-width="2" stroke-linecap="round"/><path d="M8 19h8" stroke="%23B34A2D" stroke-width="2" stroke-linecap="round"/></svg>
+        </span>
+        <div>
+          <h1>Being Human <span class="tag">with a broken edge</span></h1>
+        </div>
+      </div>
+      <nav>
+        <a class="btn ghost" href="#about">About</a>
+        <a class="btn ghost" href="#products">Guides</a>
+        <a class="btn ghost" href="#subscribe">Subscribe</a>
+        <a class="btn" href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="wrapper split">
+        <div>
+          <div class="kicker">BHBE • Real‑Talk Motivation</div>
+          <h2>No filters. No excuses. <span style="color:var(--bronze)">Just truth.</span></h2>
+          <p class="muted">We build digital guides, courses, and content that sharpen discipline and earn peace. Veteran‑founded. Nevada‑built. For the ones still standing.</p>
+          <div class="cta">
+            <a class="btn primary" href="#products">Explore Guides</a>
+            <a class="btn" href="#subscribe">Get the 3‑Day Mind Reset</a>
+          </div>
+        </div>
+        <div>
+          <div class="grid cols-3">
+            <div class="card"><span class="pill">Mindset</span><h3>Discipline Protocol</h3><p class="muted">21‑day routine to rebuild focus and calm.</p></div>
+            <div class="card"><span class="pill">Real‑Talk</span><h3>Quiet Strength</h3><p class="muted">Raw truths for hard seasons. Audio + PDF.</p></div>
+            <div class="card"><span class="pill">Tools</span><h3>Creator Ops Kit</h3><p class="muted">Prompts, templates, and workflow to ship daily.</p></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="about">
+      <div class="wrapper split">
+        <div>
+          <h3>Being Human with a Broken Edge</h3>
+          <p class="muted">BHBE is a real‑talk media brand. We turn scars into signal — short films, guides, and tools that help you move with intention. No hype. No shortcuts. Just the work.</p>
+          <ul class="muted">
+            <li>Digital‑first: PDFs, audio, and mini‑courses</li>
+            <li>Faceless content with cinematic grit</li>
+            <li>Built in Nevada • Veteran‑founded</li>
+          </ul>
+        </div>
+        <div>
+          <div class="card">
+            <h3>Mission</h3>
+            <p class="muted">Make it easier to choose discipline over distraction and peace over chaos. If you needed to hear this today — you’re not done.</p>
+          </div>
+          <div class="card" style="margin-top:16px">
+            <h3>Values</h3>
+            <p class="muted">Truth • Responsibility • Consistency • Courage • Compassion</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="products">
+      <div class="wrapper">
+        <h3>Guides & Digital Drops</h3>
+        <p class="muted">Plug‑and‑play assets to steady your routine and sharpen your edge. Hosted on Gumroad (instant download).</p>
+        <div class="grid cols-3" style="margin-top:16px">
+          <div class="card">
+            <h3>Real‑Talk Handbook</h3>
+            <p class="muted">30 pages of principles + reflection prompts.</p>
+            <a class="btn" href="#" target="_blank" rel="noopener">Buy on Gumroad</a>
+          </div>
+          <div class="card">
+            <h3>Discipline Protocol</h3>
+            <p class="muted">21‑day habit reset — PDF + printable tracker.</p>
+            <a class="btn" href="#" target="_blank" rel="noopener">Buy on Gumroad</a>
+          </div>
+          <div class="card">
+            <h3>Quiet Strength (Audio)</h3>
+            <p class="muted">10 short tracks for hard mornings.</p>
+            <a class="btn" href="#" target="_blank" rel="noopener">Buy on Gumroad</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="subscribe">
+      <div class="wrapper">
+        <h3>Get the 3‑Day Mind Reset</h3>
+        <p class="muted">Short, sharp emails. Zero fluff. Unsubscribe anytime.</p>
+        <form class="subscribe" onsubmit="subscribe(event)">
+          <input type="email" name="email" placeholder="you@domain.com" required />
+          <button class="btn primary" type="submit">Join Free</button>
+        </form>
+        <p class="legal">By subscribing you agree to receive occasional emails. We respect your time and privacy.</p>
+      </div>
+    </section>
+
+    <section id="contact">
+      <div class="wrapper">
+        <h3>Contact</h3>
+        <p class="muted">Partnerships, press, and questions.</p>
+        <div class="cta">
+          <a class="btn" href="mailto:contact@bhbe.co">contact@bhbe.co</a>
+          <a class="btn ghost" href="#" aria-label="Instagram">Instagram</a>
+          <a class="btn ghost" href="#" aria-label="YouTube">YouTube</a>
+          <a class="btn ghost" href="#" aria-label="TikTok">TikTok</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrapper">
+      <div class="kicker">BHBE</div>
+      <p class="muted">© <span id="y"></span> BHBE Media LLC • Nevada • All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script>
+    // simple email capture stub (replace with your provider later)
+    function subscribe(e){
+      e.preventDefault();
+      const email = e.target.email.value.trim();
+      if(!email){return}
+      // Placeholder: opens mailto draft. Swap for ConvertKit/Beehiiv later.
+      window.location.href = `mailto:contact@bhbe.co?subject=Subscribe%20Me&body=Please%20add%20${encodeURIComponent(email)}%20to%20the%203-Day%20Mind%20Reset.`;
+    }
+    document.getElementById('y').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
